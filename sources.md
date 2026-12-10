@@ -147,3 +147,5 @@ Statut : `validé` (suivi actif) / `candidat` (détecté, à valider). Cette lis
 | Vêtir | Concurrent | Transverse | 2026-11-13 | Éditeur d'une plateforme IA de styling/garde-robe digitale et dashboard clienteling ; brevet obtenu en nov. 2026. |
 | Olymp (Olymp Bezner KG) | Enseigne | Mode & prêt-à-porter premium | 2026-11-13 | Fabricant/enseigne de mode masculine premium ; programme de fidélité paneuropéen sur Salesforce Loyalty Cloud (date de l'article source non vérifiable, à confirmer). |
 | Chalhoub Group | Enseigne | Luxe | 2026-11-13 | Distributeur/partenaire de marques luxe au Moyen-Orient (Faces, Level Shoes) ; assistant IA générative interne "Layla AI" pour le clienteling. |
+| Total Wine & More | Enseigne | Alimentaire premium | 2026-12-10 | Plus grand caviste indépendant américain (300+ magasins) ; paiements et programme &MORE Rewards (Talon.One) unifiés sur Adyen (3 déc. 2026). |
+| Hekanize | Concurrent | Transverse | 2026-12-10 | Éditeur de la plateforme IA HEKA de Team Relationship Management pour équipes magasin ; partenariat avec Tulip annoncé le 1er déc. 2026. |
