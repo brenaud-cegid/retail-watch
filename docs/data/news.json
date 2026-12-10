@@ -207,5 +207,43 @@
     "title_en": "Van Cleef & Arpels (Richemont) leans on in-house AI to prep every client appointment",
     "title_fr": "Van Cleef & Arpels (Richemont) mise sur l'IA interne pour préparer chaque rendez-vous client",
     "typology": ["crm", "data"]
+  },
+  {
+    "_id": "adyen-totalwine-20261203-payments",
+    "added_at": "2026-12-10T07:35:00Z",
+    "continent": "amerique_nord",
+    "country": "etats_unis",
+    "date": "2026-12-03",
+    "is_example": false,
+    "link": "https://www.adyen.com/press-and-media/adyen-powers-total-wine-loyalty-payments",
+    "sector": ["alimentaire"],
+    "source_name": "Adyen",
+    "source_type": "concurrent",
+    "summary_long_en": "Adyen announced that Total Wine & More, the largest independent US wine and spirits retailer, selected it as primary payments provider for in-store and online. The retailer consolidates five POS, gateway, processing and tokenization vendors into one unified commerce platform. Around 99% of legacy terminals are replaced with Adyen terminals pre-integrated with Oracle Xstore. Talon.One powers the &MORE Rewards loyalty programme, with about 70% of shoppers identified automatically at checkout by linking payment tokens to loyalty profiles. Figures come from the vendor's press release.",
+    "summary_long_fr": "Adyen annonce que Total Wine & More, plus grand caviste indépendant américain, l'a retenu comme prestataire principal de paiement en magasin et en ligne. L'enseigne regroupe cinq fournisseurs de caisse, passerelle, traitement et tokenisation sur une seule plateforme de commerce unifié. Environ 99 % du parc de terminaux historiques est remplacé par des terminaux Adyen préintégrés à Oracle Xstore. Talon.One alimente le programme de fidélité &MORE Rewards, avec environ 70 % des clients identifiés automatiquement en caisse grâce au lien entre jetons de paiement et profils fidélité. Les chiffres sont ceux du communiqué de l'éditeur.",
+    "summary_short_en": "US wine retailer Total Wine & More replaces five vendors with Adyen and links in-store payment to its &MORE Rewards loyalty programme.",
+    "summary_short_fr": "Le caviste américain Total Wine & More remplace cinq prestataires par Adyen et relie paiement en magasin et programme de fidélité &MORE Rewards.",
+    "title_en": "Total Wine & More unifies payments and loyalty on Adyen across 300+ stores",
+    "title_fr": "Total Wine & More unifie paiements et fidélité sur Adyen dans ses 300 magasins",
+    "typology": ["fidelite", "wallet", "exp"]
+  },
+  {
+    "_id": "tulip-hekanize-20261201-partnership",
+    "added_at": "2026-12-10T07:35:00Z",
+    "continent": "europe",
+    "country": "",
+    "date": "2026-12-01",
+    "is_example": false,
+    "link": "https://www.tulip.com/press/tulip-hekanize-strategic-partnership/",
+    "sector": ["transverse"],
+    "source_name": "Tulip (ex-Tulip + Salesfloor)",
+    "source_type": "concurrent",
+    "summary_long_en": "Tulip, a clienteling platform, announced a strategic partnership with Hekanize, developer of the AI-powered HEKA Team Relationship Management platform. The integration connects store operations (collection launches, training, daily priorities) with customer outreach and appointments. Cited use cases include preparing associates ahead of client appointments and keeping service consistent with brand standards. The partnership aims to expand Tulip's reach among European retailers, notably luxury and premium, with AI agents on both platforms.",
+    "summary_long_fr": "Tulip, plateforme de clienteling, annonce un partenariat stratégique avec Hekanize, éditeur de la plateforme IA HEKA de gestion de la relation avec les équipes magasin. L'intégration relie les opérations magasin (lancements de collections, formation, priorités du jour) à la relation client (prise de contact, rendez-vous). Les cas d'usage cités incluent la préparation des vendeurs avant un rendez-vous client et la cohérence du service avec les standards de la marque. Le partenariat vise à étendre la présence de Tulip auprès des enseignes européennes, en particulier luxe et premium, avec des agents IA sur les deux plateformes.",
+    "summary_short_en": "Tulip and Hekanize link clienteling with store team management, targeting European luxury and premium retailers.",
+    "summary_short_fr": "Tulip et Hekanize connectent clienteling et pilotage des équipes magasin, avec un focus sur le luxe et le premium en Europe.",
+    "title_en": "Tulip partners with Hekanize to connect clienteling and store operations",
+    "title_fr": "Tulip s'associe à Hekanize pour relier clienteling et opérations magasin",
+    "typology": ["crm", "exp"]
   }
 ]
