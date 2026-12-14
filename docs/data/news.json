@@ -245,5 +245,24 @@
     "title_en": "Tulip partners with Hekanize to connect clienteling and store operations",
     "title_fr": "Tulip s'associe à Hekanize pour relier clienteling et opérations magasin",
     "typology": ["crm", "exp"]
+  },
+  {
+    "_id": "eagle-eye-20261210-personalized-picks",
+    "added_at": "2026-12-14T09:55:00Z",
+    "continent": "international",
+    "country": "",
+    "date": "2026-12-10",
+    "is_example": false,
+    "link": "https://itbrief.com.au/story/eagle-eye-launches-personalised-weekly-retail-offer-rankings",
+    "sector": ["transverse"],
+    "source_name": "Eagle Eye",
+    "source_type": "concurrent",
+    "summary_long_en": "Eagle Eye has launched Personalized Picks, which ranks the promotions a retailer already runs (discounts, loyalty-point offers) by relevance to each shopper. Results can feed promotional emails, digital flyers and in-app feeds. Ranking draws on regular purchases, what similar shoppers buy and recent stock-up purchases; every offer remains available to all, only the order changes, and merchandisers can set priorities and per-category caps. The vendor emphasizes Asia Pacific, says a first campaign can go live in six weeks without point-of-sale integration, and cites engagement gains seen in Europe and North America (vendor-reported figures).",
+    "summary_long_fr": "Eagle Eye lance Personalized Picks, qui classe les promotions déjà proposées par un retailer (remises, offres en points de fidélité) selon leur pertinence pour chaque client. Les résultats peuvent alimenter e-mails promotionnels, catalogues numériques et flux dans l'application. Le classement s'appuie sur les achats réguliers, ceux de clients similaires et les récents achats de réapprovisionnement ; toutes les offres restent accessibles, seul l'ordre change, et les merchandisers peuvent fixer des priorités et des plafonds par catégorie. L'éditeur met l'accent sur l'Asie-Pacifique, annonce une première campagne en six semaines sans intégration en caisse et cite des gains d'engagement observés en Europe et en Amérique du Nord (chiffres issus du communiqué éditeur).",
+    "summary_short_en": "Eagle Eye introduces a tool that ranks a retailer's weekly promotions by relevance for each individual shopper.",
+    "summary_short_fr": "Eagle Eye propose un outil qui ordonne les promotions hebdomadaires d'un retailer selon la pertinence pour chaque client.",
+    "title_en": "Eagle Eye launches Personalized Picks to rank promotions per shopper",
+    "title_fr": "Eagle Eye lance Personalized Picks pour classer les promotions par client",
+    "typology": ["promo", "fidelite", "data"]
   }
 ]
